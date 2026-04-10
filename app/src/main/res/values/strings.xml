@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">类人连点</string>
+    <string name="accessibility_service_description">用于在屏幕上执行模拟点击手势。请在个人合法场景下使用。</string>
+    <string name="channel_overlay">悬浮控制</string>
+    <string name="notification_running">连点运行中，点击通知返回应用</string>
+</resources>
